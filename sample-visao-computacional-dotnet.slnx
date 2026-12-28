@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/InspecaoEpi/InspecaoEpi.csproj" />
+    <Project Path="src/Cenarios/Cenarios.csproj" />
+  </Folder>
+</Solution>
